@@ -1,36 +1,7 @@
 import './App.css'
-import reactIMG from './assets/react-core-concepts.png'
+import Header from "./components/Header.jsx";
+import CoreConcepts from "./components/CoreConcepts.jsx";
 import {CORE_CONCEPTS} from './Data/data.js'
-
-const reactDescriptions = ['Fundamentals', 'Crucial', 'Core']
-
-function genRandomInt(max) {
-    return Math.floor(Math.random() * (max + 1));
-}
-
-function Header() {
-    const description = reactDescriptions[genRandomInt(reactDescriptions.length - 1)];
-    return (
-        <header>
-            <img src={reactIMG} alt="react core concepts"/>
-            <h1>React Essentials</h1>
-            <p>
-                {description} React concepts you will need for almost any app you are
-                going to build!
-            </p>
-        </header>
-    );
-}
-
-function CoreConcepts({image,title,description}) {
-    return (
-        <li>
-            <img src={image} alt={title}/>
-            <h3>{title}</h3>
-            <p>{description}</p>
-        </li>
-    );
-}
 
 function App() {
     return (
@@ -40,16 +11,9 @@ function App() {
                 <section id="core-concepts">
                     <h2>Core Concepts</h2>
                     <ul>
-                        <CoreConcepts
-                            title={CORE_CONCEPTS[0].title}
-                            description={CORE_CONCEPTS[0].description}
-                            image={CORE_CONCEPTS[0].image}
-                        />
-
-                        <CoreConcepts {...CORE_CONCEPTS[1]}  />
-                        <CoreConcepts {...CORE_CONCEPTS[2]}  />
-                        <CoreConcepts {...CORE_CONCEPTS[3]}  />
-
+                        {CORE_CONCEPTS.map(item =>
+                        <CoreConcepts key={item.title}  {...item}  /> // spreading
+                        )}
                     </ul>
                 </section>
             </main>
