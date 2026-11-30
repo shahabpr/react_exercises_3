@@ -19,7 +19,7 @@
 - مسیریابی (React Router) و یک پروژهٔ کوچک پایانی.
 
 ## ساختار پروژه
-- `src/main.jsx` — نقطهٔ ورود و mount کردن React.
+- `src/index.jsx` — نقطهٔ ورود و mount کردن React.
 - `src/App.jsx` — کامپوننت اصلی (محل تمرین‌ها).
 - `src/App.css` / `src/index.css` — استایل‌ها.
 - `public/` — فایل‌های استاتیک.

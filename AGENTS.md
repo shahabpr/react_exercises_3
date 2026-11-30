@@ -14,7 +14,7 @@
 ## استک پروژه
 - React 19 + Vite 8، جاوااسکریپت با JSX (بدون TypeScript).
 - ESLint 10 + eslint-plugin-react-hooks / react-refresh.
-- نقطهٔ ورود: `src/main.jsx`؛ کامپوننت اصلی: `src/App.jsx` (در حال ساخت).
+- نقطهٔ ورود: `src/index.jsx`؛ کامپوننت اصلی: `src/App.jsx` (در حال ساخت).
 
 ## دستورات
 - اجرا: `npm run dev`
