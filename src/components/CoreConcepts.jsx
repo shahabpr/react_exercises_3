@@ -1,5 +1,3 @@
-
-
 export default function CoreConcepts({image,title,description}) { // destructuring
     return (
         <li>

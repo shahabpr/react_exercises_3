@@ -9,9 +9,6 @@ html {
   line-height: 1.5;
   color: #ebe7ef;
   background: radial-gradient(#280a48, #20043d);
-  /*-webkit-font-smoothing: antialiased;*/
-  /*-moz-osx-font-smoothing: grayscale;*/
-  /*-webkit-text-size-adjust: 100%;*/
   min-height: 80rem;
 }
 
@@ -27,7 +24,6 @@ header img {
 }
 
 header h1 {
-  margin: 0;
   padding: 0 2rem;
   font-family: sans-serif;
   font-size: 5rem;
@@ -38,7 +34,6 @@ header h1 {
 }
 
 header p {
-  margin: 0;
   font-size: 1.25rem;
   color: #8964b0;
   font-family: "Roboto Condensed", sans-serif;
