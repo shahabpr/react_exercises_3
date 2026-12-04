@@ -1,5 +1,6 @@
-import reactIMG from '../assets/react-core-concepts.png'
+import reactIMG from '../../assets/react-core-concepts.png'
 const reactDescriptions = ['Fundamentals', 'Crucial', 'Core']
+import './Header.css'
 
 function genRandomInt(max) {
     return Math.floor(Math.random() * (max + 1));

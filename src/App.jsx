@@ -1,6 +1,6 @@
 import './App.css'
-import Header from "./components/Header.jsx";
-import CoreConcepts from "./components/CoreConcepts.jsx";
+import Header from "./components/header/Header.jsx";
+import CoreConcepts from "./components/coreConcepts/CoreConcepts.jsx";
 import {CORE_CONCEPTS} from './Data/data.js'
 
 function App() {
